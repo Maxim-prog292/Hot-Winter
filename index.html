@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Снеговик-Беглец</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div id="main-menu" class="screen active">
+      <h1>Жаркая зима</h1>
+      <p>Быстро "замораживай" снеговиков, пока они не растаяли!</p>
+      <button id="start-button" class="btn">Начать Игру</button>
+    </div>
+
+    <div id="rules-modal" class="modal">
+      <div class="modal-content">
+        <h2>Правила игры</h2>
+        <p>
+          1. Быстро нажимай на снеговиков, чтобы "заморозить" их и получить
+          очки.
+        </p>
+        <p>2. У тебя 90 секунд.</p>
+        <p>3. Если 5 снеговиков растают, игра окончена.</p>
+        <p>
+          4. Остерегайся Снеговиков-Злюк (черные) — они штрафуют за касание.
+        </p>
+        <button id="close-rules-button" class="btn">Закрыть</button>
+      </div>
+    </div>
+
+    <div id="game-screen" class="screen">
+      <div id="hud">
+        <div class="stat">СЧЁТ: <span id="score-display">0</span></div>
+        <div class="stat">ТАЙМЕР: <span id="timer-display">90</span></div>
+        <div class="stat">
+          РАСТАЯЛО (лимит 5): <span id="melts-display">0</span>
+        </div>
+      </div>
+      <div id="game-field"></div>
+    </div>
+
+    <div id="game-over-screen" class="screen">
+      <div class="game-over-content">
+        <h1>❄️ Игра Окончена! ❄️</h1>
+        <p>Ваш финальный счёт:</p>
+        <p class="final-score" id="final-score-display">0</p>
+        <button id="restart-button" class="btn">Сыграть Снова</button>
+        <button id="menu-return-button" class="btn">В Главное Меню</button>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
