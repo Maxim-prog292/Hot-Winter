@@ -1,3 +1,6 @@
+* {
+  user-select: none;
+}
 body {
   font-family: "Comic Sans MS", sans-serif;
   margin: 0;
@@ -168,10 +171,9 @@ body {
   100% {
     transform: translate(400px, 1180px) rotate(720deg);
     opacity: 0;
-  } /* +400px для эффекта ветра вправо */
+  }
 }
 
-/* Задержка для разных снежинок */
 .snowflake:nth-child(2n) {
   animation-delay: 2s;
   animation-duration: 12s;
@@ -192,8 +194,30 @@ body {
   transform: scale(0.6);
 }
 
-/* Эффект таяния (остается в JS, но можно добавить CSS opacity) */
 .snowman.melting {
   transition: opacity 2s linear; /* Плавное исчезание */
   opacity: 0;
+}
+#exit-button {
+  width: 300px;
+  height: 70px;
+  font-size: 34px;
+  color: #000000;
+  margin-top: 40px;
+  text-decoration: none;
+  border-radius: 24px;
+  font-family: Arial, Helvetica, sans-serif;
+  font-weight: 400 !important;
+  background: rgba(255, 255, 255, 0.3);
+  backdrop-filter: blur(5px);
+  box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+  text-shadow: none;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  transition: background 0.4s, transform 0.2s, box-shadow 0.3s;
+  line-height: 70px;
+}
+
+#exit-button:active {
+  transform: scale(1.05);
+  box-shadow: 0 0 10px rgba(255, 255, 255, 0.5);
 }
