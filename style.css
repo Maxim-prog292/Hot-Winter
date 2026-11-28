@@ -1,0 +1,47 @@
+h1 { font-size:clamp(72px,7.3vw,112px); line-height:.94; margin:16px 0 26px; }
+.welcome-screen { grid-template-columns:1.15fr 1fr; }
+.guide-ticket { min-height:126px; gap:22px; padding:19px 28px; }
+.guide-ticket>svg,.guide-ticket:nth-child(2)>svg { width:58px; height:85px; margin:0; transform:rotate(-6deg); }
+.guide-ticket:nth-child(2)>svg { transform:rotate(7deg); }
+.guide-ticket small { font-size:12px; }
+.hero-snowman { animation:snowman-sway 6s ease-in-out infinite; transform-origin:240px 350px; }
+@keyframes snowman-sway { 0%,100% { transform:rotate(-2deg); }50% { transform:rotate(2deg); } }
+.snow-garden { position:absolute; inset:0 max(35px,calc((100vw - 1440px)/2)) 65px; display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); grid-template-rows:repeat(3,minmax(0,1fr)); gap:12px 28px; padding:10px 0; }
+.snow-slot { position:relative; min-width:0; min-height:0; }
+.snow-bank { position:absolute; bottom:8%; left:50%; transform:translateX(-50%); width:75%; max-width:235px; height:36%; opacity:.42; pointer-events:none; }
+.snow-target { position:absolute; left:50%; bottom:17%; height:clamp(85px,17vh,180px); max-height:83%; width:70%; max-width:190px; transform:translateX(-50%); border:0; background:transparent; padding:0; color:var(--paper-cream); cursor:pointer; touch-action:none; -webkit-user-select:none; user-select:none; -webkit-tap-highlight-color:transparent; }
+.snow-target:focus-visible { outline:3px solid #f2ca73; outline-offset:5px; border-radius:12px; }
+.snow-target svg { width:100%; height:100%; pointer-events:none; filter:drop-shadow(3px 5px 0 #14374233); }
+.snow-target .snow-figure { width:100%; height:100%; transform-origin:50% 90%; }
+.snow-target.active .snow-figure { animation:paper-appear .17s ease-out both; }
+@keyframes paper-appear { from { opacity:0; transform:translateY(9px) scale(.9); }to { opacity:1; transform:translateY(0) scale(1); } }
+.melt-meter { position:absolute; bottom:-7px; left:26%; right:26%; height:4px; background:#bfd2cb40; border-radius:3px; overflow:hidden; pointer-events:none; }
+.melt-meter i { display:block; height:100%; background:#cde3d9; transform-origin:left; }
+.snow-target.bonus .melt-meter i { background:#ebcd84; }
+.snow-target.coal .melt-meter i { background:#829c9d; }
+.snow-target.urgent .melt-meter i { background:#e99a76; }
+.snow-target.frozen .snow-figure { animation:freeze-pop .55s ease-out both; }
+@keyframes freeze-pop { 0% { transform:scale(1); }35% { transform:scale(1.1); }100% { transform:scale(.95); opacity:0; } }
+.snow-target.frozen::after { content:'❄'; position:absolute; top:10%; left:10%; color:#d3edf0; font-size:32px; pointer-events:none; }
+.snow-target.melting .snow-figure { animation:paper-melt .6s ease-in both; }
+@keyframes paper-melt { to { transform:scaleY(.12) scaleX(1.2); opacity:0; } }
+.snow-target.penalty .snow-figure { animation:coal-shake .5s ease-out both; }
+@keyframes coal-shake { 0%,40% { transform:rotate(-9deg); }20%,60% { transform:rotate(9deg); }100% { opacity:0; transform:scale(.8); } }
+.snow-target:not(.active) { cursor:default; pointer-events:none; }.snow-target:not(.active) .melt-meter { display:none; }
+.score-popup { position:absolute; z-index:2; left:50%; top:8%; transform:translateX(-50%); color:#f7e7ba; font:700 30px var(--paper-title-font); text-shadow:0 2px #234953; animation:points-up .65s ease-out both; pointer-events:none; }
+.score-popup.bad { color:#f3a68c; }
+@keyframes points-up { from { opacity:1; margin-top:0; }to { opacity:0; margin-top:-28px; } }
+.play-hint { position:absolute; left:20px; right:20px; bottom:32px; text-align:center; font-size:clamp(16px,1.6vw,22px); color:#345661; pointer-events:none; transition:opacity .3s; }.play-hint.faded { opacity:0; }
+.time-track { position:absolute; left:25%; right:25%; bottom:16px; height:4px; background:#8ba7a477; overflow:hidden; border-radius:5px; }.time-track i { display:block; height:100%; background:#547b7a; transform-origin:left; }
+.score-caption { margin-top:4px; }
+@media(max-width:1050px) { .guide-ticket { padding:18px; gap:14px; }.guide-ticket>svg,.guide-ticket:nth-child(2)>svg { width:47px; height:73px; }.snow-garden { inset-inline:25px; gap:12px; }.guide-ticket small { font-size:11px; } }
+@media(max-width:760px) { h1 { font-size:clamp(52px,12vw,78px); margin:8px 0 18px; line-height:1; }h1 br { display:none; }h1 br::after { content:' '; }.welcome-screen { gap:18px; }.welcome-art>svg { height:165px; }.hero-description { font-size:14px; max-width:410px; }.art-note { font-size:18px; }.guide-ticket { padding:15px 8px; gap:10px; }.guide-ticket>svg,.guide-ticket:nth-child(2)>svg { width:46px; height:67px; }.guide-ticket b { font-size:17px; }.guide-ticket small { font-size:10px; }.snow-garden { grid-template-columns:repeat(3,minmax(0,1fr)); grid-template-rows:repeat(4,minmax(0,1fr)); inset:0 16px 68px; gap:10px 5px; padding:8px 0; }.snow-target { height:clamp(72px,13vh,132px); width:92%; max-height:86%; bottom:14%; }.snow-bank { width:100%; bottom:7%; }.melt-meter { left:23%; right:23%; height:3px; bottom:-3px; }.score-popup { font-size:24px; }.play-hint { font-size:16px; }.time-track { left:18%; right:18%; } }
+@media(max-width:400px) { .welcome-art>svg { height:135px; }.guide-ticket b { font-size:15px; }.guide-ticket small { font-size:10px; }.hero-description { font-size:13px; }h1 { font-size:47px; }.guide-ticket>svg,.guide-ticket:nth-child(2)>svg { width:40px; height:58px; }.welcome-screen { gap:14px; } }
+@media(max-height:730px) and (min-width:761px) { h1 { font-size:72px; margin:10px 0 18px; }.guide-ticket { min-height:100px; padding:12px 22px; }.guide-ticket>svg,.guide-ticket:nth-child(2)>svg { width:45px; height:65px; }.snow-garden { bottom:48px; }.snow-target { max-height:86%; }.play-hint { bottom:28px; font-size:16px; } }
+@media(prefers-reduced-motion:reduce) { .hero-snowman { animation:none; } }
+
+body[data-phase="paused"] .snow-garden *, body[data-phase="rules"] .snow-garden * { animation-play-state:paused; }
+
+/* Native deformation frames retain their ground and scale. */
+.snow-target.native-melt .snow-figure{animation:native-melt-fade .65s linear both}
+@keyframes native-melt-fade{0%,80%{opacity:1;transform:none}100%{opacity:0;transform:none}}

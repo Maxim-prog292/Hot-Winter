@@ -1,0 +1,162 @@
+{
+  "source_collection": "RMI_Velvet_Interactive_Complete v02",
+  "app": "Hot-Winter-main",
+  "assets": [
+    {
+      "id": "N03",
+      "state": "normal",
+      "file": "assets/velvet/models/common/N03_normal.webp",
+      "source": "RMI_Velvet_Interactive_Complete/Models/N03/PNG/N03_normal.png",
+      "source_sha256": "92551e54e6b13f0fb9882e3fade1c4608139e8004f93b26ca49a25680c6b7857",
+      "dimensions": [
+        350,
+        512
+      ],
+      "bytes": 18532,
+      "crop": "none; full common canvas retained"
+    },
+    {
+      "id": "N03",
+      "state": "bonus",
+      "file": "assets/velvet/models/common/N03_bonus.webp",
+      "source": "RMI_Velvet_Interactive_Complete/Models/N03/PNG/N03_bonus.png",
+      "source_sha256": "50292ec2d7a1d8a5d21c3d3f928e9ab35b36591d483093099ca317094eb2a2d8",
+      "dimensions": [
+        350,
+        512
+      ],
+      "bytes": 20818,
+      "crop": "none; full common canvas retained"
+    },
+    {
+      "id": "N03",
+      "state": "danger",
+      "file": "assets/velvet/models/common/N03_danger.webp",
+      "source": "RMI_Velvet_Interactive_Complete/Models/N03/PNG/N03_danger.png",
+      "source_sha256": "9c277b4073f04fbc74aea7750deca549bcde1913d82afd30a16541c97bbd55ec",
+      "dimensions": [
+        350,
+        512
+      ],
+      "bytes": 15292,
+      "crop": "none; full common canvas retained"
+    },
+    {
+      "id": "N03",
+      "state": "frozen",
+      "file": "assets/velvet/models/common/N03_frozen.webp",
+      "source": "RMI_Velvet_Interactive_Complete/Models/N03/PNG/N03_frozen.png",
+      "source_sha256": "f551690ff6140f45e1e32f6a38a15984f0c9cc1aca03a092a7ea43810990cdfe",
+      "dimensions": [
+        350,
+        512
+      ],
+      "bytes": 21924,
+      "crop": "none; full common canvas retained"
+    },
+    {
+      "id": "N03",
+      "state": "melt_01",
+      "file": "assets/velvet/models/common/N03_melt_01.webp",
+      "source": "RMI_Velvet_Interactive_Complete/Models/N03/PNG/N03_melt_01.png",
+      "source_sha256": "b98232c45996a925c78b4f1b19f3fd978b36477447b91b262e832f7957138f4c",
+      "dimensions": [
+        350,
+        512
+      ],
+      "bytes": 17648,
+      "crop": "none; full common canvas retained"
+    },
+    {
+      "id": "N03",
+      "state": "melt_02",
+      "file": "assets/velvet/models/common/N03_melt_02.webp",
+      "source": "RMI_Velvet_Interactive_Complete/Models/N03/PNG/N03_melt_02.png",
+      "source_sha256": "199301310bfd07e198aae95ee8b5be9762c97c62f86ec3d8dd34f7566ebf8f2b",
+      "dimensions": [
+        350,
+        512
+      ],
+      "bytes": 16454,
+      "crop": "none; full common canvas retained"
+    },
+    {
+      "id": "N03",
+      "state": "melt_03",
+      "file": "assets/velvet/models/common/N03_melt_03.webp",
+      "source": "RMI_Velvet_Interactive_Complete/Models/N03/PNG/N03_melt_03.png",
+      "source_sha256": "a9f9104d83c414fcd1586c5c96bb8ca08a4e3f5c16333d4c089acd194bb9bad6",
+      "dimensions": [
+        350,
+        512
+      ],
+      "bytes": 15496,
+      "crop": "none; full common canvas retained"
+    },
+    {
+      "id": "N03",
+      "state": "melt_04",
+      "file": "assets/velvet/models/common/N03_melt_04.webp",
+      "source": "RMI_Velvet_Interactive_Complete/Models/N03/PNG/N03_melt_04.png",
+      "source_sha256": "3992213aeac54d2a70d447926a20732e91fbdb5b6057d6b77e7c2f74f3895d9e",
+      "dimensions": [
+        350,
+        512
+      ],
+      "bytes": 14216,
+      "crop": "none; full common canvas retained"
+    },
+    {
+      "id": "N03",
+      "state": "melt_05",
+      "file": "assets/velvet/models/common/N03_melt_05.webp",
+      "source": "RMI_Velvet_Interactive_Complete/Models/N03/PNG/N03_melt_05.png",
+      "source_sha256": "b3cb209e5a401ba32a20b73e3c97f514c5003e90ec482d6ea437bd7126906906",
+      "dimensions": [
+        350,
+        512
+      ],
+      "bytes": 13176,
+      "crop": "none; full common canvas retained"
+    },
+    {
+      "id": "N03",
+      "state": "melt_06",
+      "file": "assets/velvet/models/common/N03_melt_06.webp",
+      "source": "RMI_Velvet_Interactive_Complete/Models/N03/PNG/N03_melt_06.png",
+      "source_sha256": "08d7b2b6f6ee9365351cf71def96709a7bd58856d200a0b646624bcd22d73342",
+      "dimensions": [
+        350,
+        512
+      ],
+      "bytes": 12158,
+      "crop": "none; full common canvas retained"
+    },
+    {
+      "id": "N03",
+      "state": "melt_07",
+      "file": "assets/velvet/models/common/N03_melt_07.webp",
+      "source": "RMI_Velvet_Interactive_Complete/Models/N03/PNG/N03_melt_07.png",
+      "source_sha256": "a555096626f5acad6ccaf17b335788df1595842c9e6a206b6f1d6d0a7625fd84",
+      "dimensions": [
+        350,
+        512
+      ],
+      "bytes": 10984,
+      "crop": "none; full common canvas retained"
+    },
+    {
+      "id": "N03",
+      "state": "melt_08",
+      "file": "assets/velvet/models/common/N03_melt_08.webp",
+      "source": "RMI_Velvet_Interactive_Complete/Models/N03/PNG/N03_melt_08.png",
+      "source_sha256": "11217c898b7395ef79a97d3715c85cebea6607d5a7a1c63b6345a8cc905be416",
+      "dimensions": [
+        350,
+        512
+      ],
+      "bytes": 9606,
+      "crop": "none; full common canvas retained"
+    }
+  ]
+}

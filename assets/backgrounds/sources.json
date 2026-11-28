@@ -1,0 +1,25 @@
+{
+  "generator": "built-in image_gen",
+  "background_id": "snowmen",
+  "name": "Жаркая зима · Морозный парк",
+  "master": "Фоны_исходники/snowmen.png",
+  "source_size": [
+    1672,
+    941
+  ],
+  "source_sha256": "ebfd71b260cc0f92c553250fc9466d9c2a154d3e31bbec794d097244d54d8226",
+  "files": [
+    {
+      "file": "theme.webp",
+      "size": [
+        1672,
+        941
+      ],
+      "bytes": 160494,
+      "sha256": "391d8be59fd7a736215062450e3ebadb5aeedac7cc47116a893fbd274e4ec7c3",
+      "source_sha256": "ebfd71b260cc0f92c553250fc9466d9c2a154d3e31bbec794d097244d54d8226",
+      "source_master": "Фоны_исходники/snowmen.png",
+      "prompt_ref": "Background_генерация.json#snowmen"
+    }
+  ]
+}
